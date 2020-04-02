@@ -6,6 +6,6 @@ Hello and welcome to my Home Automation Project for my Final Year. In this Wiki 
 
 * User Guide
 * Structure
-* Device API
+* [Device APIs](https://github.com/vishay28/FinalYearProjectIoT/wiki/Device-APIs)
 * Circuits
 * Software Libraries
