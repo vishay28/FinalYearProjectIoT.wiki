@@ -142,7 +142,8 @@ Gets the logs file.
 
 **Responses:**
 
-Sends the log file.
+* Sends the log file.
+* **`403`**
 
 ***
 
