@@ -30,7 +30,7 @@ Gets the current status of the plug.
 
 Changes the state of the plug.
 
-**Request:** `http://<ip>/switch`
+**Request:** `http://<ip>/switch?status=true`
 
 **Responses:**
 
@@ -45,7 +45,7 @@ Changes the state of the plug.
 
 Adds a new schedule
 
-**Request:** `http://<ip>/schedule`
+**Request:** `http://<ip>/schedule?name=schedule1&timings="0 0 13 * * * *"&function=turnOn`
 
 **Responses:**
 
@@ -82,7 +82,7 @@ Deletes a specific schedule.
 
 Adds a new user to the user list.
 
-**Request:** `http://<ip>/user`
+**Request:** `http://<ip>/user?userId=ajUam7Nw5Jmow&9`
 
 **Responses:**
 
