@@ -60,7 +60,7 @@ Changes the status of the light.
 
 Adds a new schedule
 
-**Request:** `http://<ip>/schedule`
+**Request:** `http://<ip>/schedule?name=schedule1&timings="0 0 13 * * * *"&function=turnOn`
 
 **Responses:**
 
@@ -123,7 +123,7 @@ Deletes a connected temperature sensor
 
 Adds a new user to the user list.
 
-**Request:** `http://<ip>/user`
+**Request:** `http://<ip>/user?userId=ajUam7Nw5Jmow&9`
 
 **Responses:**
 
