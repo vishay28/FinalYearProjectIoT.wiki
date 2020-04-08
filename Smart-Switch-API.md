@@ -34,9 +34,8 @@ Changes the colour or status of the light.
 
 **Responses:**
 
-Returns the list of conencted devices.
-
-**`403`**
+* Returns the list of conencted devices.
+* **`403`**
 
 ### DELETE
 
@@ -76,9 +75,8 @@ Gets the logs file.
 
 **Responses:**
 
-Sends the log file.
-
-**`403`**
+* Sends the log file.
+* **`403`**
 
 ***
 
