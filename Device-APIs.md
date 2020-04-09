@@ -4,5 +4,5 @@ All of the below requests should have the header `Authorization: Basic <macAddre
 * [Smart Plug](https://github.com/vishay28/FinalYearProjectIoT/wiki/Smart-Plug-API)
 * [Smart RGB Light](https://github.com/vishay28/FinalYearProjectIoT/wiki/Smart-RGB-Light-API)
 * [Smart Switch](https://github.com/vishay28/FinalYearProjectIoT/wiki/Smart-Switch-API)
-* Smart Temperature Sensor
+* [Smart Temperature Sensor](https://github.com/vishay28/FinalYearProjectIoT/wiki/Smart-Temperature-Sensor-API)
 * Smart Motion Sensor
