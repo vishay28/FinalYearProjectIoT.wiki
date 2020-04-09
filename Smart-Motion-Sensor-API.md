@@ -78,7 +78,7 @@ Updates the latching time.
 
 ## /email
 
-## PUT
+### PUT
 
 Sets the username and password for email notifications.
 
@@ -89,7 +89,7 @@ Sets the username and password for email notifications.
 * **`204`**
 * **`403`**
 
-## GET
+### GET
 
 Gets the status of the whether notifications are turned on.
 
