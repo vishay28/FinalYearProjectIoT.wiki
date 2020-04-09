@@ -23,12 +23,12 @@ Adds a new connected device.
 
 **Responses:**
 
-* **`200`:** `{"status":true, "r":"255", "g":"255", "b":"255", "christmas":"true"}`
+* **`204`**
 * **`403`**
 
 ### GET
 
-Changes the colour or status of the light.
+Gets the IP address of the device that the switch is connected to
 
 **Request:** `http://<ip>/devices`
 
