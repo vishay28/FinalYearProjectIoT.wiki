@@ -24,3 +24,17 @@ Sets the network details.
 * **`201`**
 * **`403`**
 
+***
+
+## /logs
+
+### GET
+
+Gets the logs file.
+
+**Request:** `http://<ip>/logs`
+
+**Responses:**
+
+* Sends the log file.
+* **`403`**
