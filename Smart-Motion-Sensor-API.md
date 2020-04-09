@@ -23,12 +23,12 @@ Adds a new connected device.
 
 **Responses:**
 
-* **`200`:** `{"status":true, "r":"255", "g":"255", "b":"255", "christmas":"true"}`
+* **`204`**
 * **`403`**
 
 ### GET
 
-Changes the colour or status of the light.
+Gets a list of connected devices
 
 **Request:** `http://<ip>/devices`
 
@@ -56,11 +56,48 @@ Deletes a specific connected device.
 
 Gets the current latching time.
 
-**Request:** `http://<ip>/devices?ip=192.168.1.100`
+**Request:** `http://<ip>/time`
 
 **Responses:**
 
-* **`200`:** `{"status":true, "r":"255", "g":"255", "b":"255", "christmas":"true"}`
+* **`200`:** `{"time":"300"}`
+* **`403`**
+
+### PUT
+
+Updates the latching time.
+
+**Request:** `http://<ip>/time?time=600`
+
+**Responses:**
+
+* **`204`**
+* **`403`**
+
+***
+
+## /email
+
+## PUT
+
+Sets the username and password for email notifications.
+
+**Request:** `http://<ip>/email?username=johndoe@gmail.com&password=12345`
+
+**Responses:**
+
+* **`204`**
+* **`403`**
+
+## GET
+
+Gets the status of the whether notifications are turned on.
+
+**Request:** `http://<ip>/email`
+
+**Responses:**
+
+* **`204`:** `{"notification":"true"}`
 * **`403`**
 
 ***
