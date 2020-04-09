@@ -23,66 +23,36 @@ Gets all the connected links.
 
 **Responses:**
 
-* **`200`:** `{"linkData":"link1,20,normal,192.168.1"}`
-* **`403`**
-
-### PUT
-
-Changes the colour or status of the light.
-
-**Request:** `http://<ip>/colour?r=255&g=255&b=255&christmas=false`
-
-**Responses:**
-
-* **`200`:** `{"linkData":"link1,20,normal,192.168.1"}`
-* **`403`**
-
-***
-
-## /switch
-
-### PUT
-
-Changes the status of the light.
-
-**Request:** `http://<ip>/switch?status=true`
-
-**Responses:**
-
-* **`204`**
-* **`403`**
-
-***
-
-## /schedule
-
-### POST
-
-Adds a new schedule
-
-**Request:** `http://<ip>/schedule?name=schedule1&timings="0 0 13 * * * *"&function=turnOn`
-
-**Responses:**
-
-* **`201`**
+* Sends the list of linked devices
 * **`403`**
 
 ### GET
 
-Gets the info for a specific schedule.
+Gets the data for a specific link
 
-**Request:** `http://<ip>/schedule?name=<scheduleName>`
+**Request:** `http://<ip>/link?name=<linkName>`
 
 **Responses:**
 
-* **`200`:** `{"row":"schedule1, 0 0 13 * * *, turnOn, 01"}`
+* **`200`:** `{"linkData":"link1,20,normal,192.168.1.100"}`
+* **`403`**
+
+### POST
+
+Adds a new link.
+
+** Request:** `http://<ip>/link?name=link1&threshold=20?mode=normal&device=192.168.1.100`
+
+**Responses:**
+
+* **`204`**
 * **`403`**
 
 ### DELETE
 
-Deletes a specific schedule.
+Deletes a link.
 
-**Request:** `http://<ip>/schedule?name=<scheduleName>`
+** Request:** `http://<ip>/link?name=link1`
 
 **Responses:**
 
@@ -91,28 +61,17 @@ Deletes a specific schedule.
 
 ***
 
-## /sensor
+## /temp
 
-### POST
+### GET
 
-Sets the temperature sensor in which to get data from.
+Gets the current temperature.
 
-**Request:** `http://<ip>/sensor?ip=192.168.1.100`
-
-**Responses:**
-
-* **`204`**
-* **`403`**
-
-### DELETE
-
-Deletes a connected temperature sensor
-
-**Request:** `http://<ip>/sensor`
+**Request:** `http://<ip>/temp`
 
 **Responses:**
 
-* **`204`**
+* **`200`:** `{"temp":"20"}`
 * **`403`**
 
 ***
@@ -142,7 +101,8 @@ Gets the logs file.
 
 **Responses:**
 
-Sends the log file.
+* Sends the log file.
+* **`403`**
 
 ***
 
