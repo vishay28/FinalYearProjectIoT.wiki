@@ -15,6 +15,8 @@ Gets the status of the whether notifications are turned on.
 
 ## /setup
 
+### POST
+
 Sets the network details.
 
 **Request:** `http://<ip>/setup`
