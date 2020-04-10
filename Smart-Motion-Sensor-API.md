@@ -97,7 +97,7 @@ Gets the status of the whether notifications are turned on.
 
 **Responses:**
 
-* **`204`:** `{"notification":"true"}`
+* **`200`:** `{"notification":"true"}`
 * **`403`**
 
 ***
