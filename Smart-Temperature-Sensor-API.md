@@ -41,7 +41,7 @@ Gets the data for a specific link
 
 Adds a new link.
 
-** Request:** `http://<ip>/link?name=link1&threshold=20?mode=normal&device=192.168.1.100`
+**Request:** `http://<ip>/link?name=link1&threshold=20?mode=normal&device=192.168.1.100`
 
 **Responses:**
 
