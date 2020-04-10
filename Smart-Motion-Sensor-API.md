@@ -41,7 +41,7 @@ Gets a list of connected devices
 
 Deletes a specific connected device.
 
-** Request:** `http://<ip>/devices?ip=192.168.1.100`
+**Request:** `http://<ip>/devices?ip=192.168.1.100`
 
 **Responses:**
 
