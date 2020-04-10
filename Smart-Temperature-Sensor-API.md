@@ -52,7 +52,7 @@ Adds a new link.
 
 Deletes a link.
 
-** Request:** `http://<ip>/link?name=link1`
+**Request:** `http://<ip>/link?name=link1`
 
 **Responses:**
 
