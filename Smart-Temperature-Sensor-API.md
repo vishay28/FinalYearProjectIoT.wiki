@@ -8,7 +8,7 @@ Gets the device IP address on the network and the device type.
 
 **Responses:**
 
-* **`200`:** `{"192.168.1.200":"smartLight"}`
+* **`200`:** `{"192.168.1.200":"smartTemp"}`
 * **`403`**
 
 ***
